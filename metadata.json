@@ -1,0 +1,6 @@
+{
+  "name": "KOVA Objects",
+  "description": "Curated architectural objects, hardware, and homeware storefront with shopping cart and secure payment gateway checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
